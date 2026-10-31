@@ -26,7 +26,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="pt">
-      <body className={`${inter.variable} ${jetbrainsMono.variable} font-body bg-primary text-text-primary`}>
+      <body className={`${inter.variable} ${jetbrainsMono.variable} font-body bg-primary text-text-primary scroll-smooth motion-reduce:scroll-auto`}>
         <Header />
         {children}
         <WhatsAppBubble />

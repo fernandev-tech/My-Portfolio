@@ -1,6 +1,9 @@
+"use client";
+
 import Image from "next/image";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import type { IconType } from "react-icons";
+import { motion } from 'motion/react'
 
 type WorkLink = {
     label: string;
@@ -24,34 +27,55 @@ const workLinks: WorkLink[] = [
     },
 ];
 
+{/*Animação para conteúdo textual*/ }
+const fadeUp = (delay: number) => ({
+    initial: { opacity: 0, y: 30 },
+    animate: { opacity: 1, y: 0 },
+    transition: { duration: 0.8, delay },
+});
+
+{/*Animação para a imagem*/ }
+const fadeScale = (delay: number) => ({
+    initial: { opacity: 0, scale: 0.95 },
+    animate: { opacity: 1, scale: 1 },
+    transition: { duration: 0.8, delay },
+});
+
 export function Hero() {
 
     return (
         <section
             id="top"
-            className="mx-auto flex min-h-screen max-w-6xl items-center px-4 py-10 font-mono sm:px-6 sm:py-14 md:py-20"
+            className="mx-auto flex max-w-6xl items-center px-4 py-10 font-mono sm:px-6 sm:py-14 md:py-20"
         >
-            <div className="flex w-full flex-col items-stretch gap-8 md:flex-row md:items-center md:gap-10">
+            <div className="flex w-full flex-col items-stretch gap-8 md:flex-row md:items-center md:gap-12">
 
                 {/* Conteúdo textual */}
-                <div className="flex min-w-0 flex-1 flex-col items-start gap-5">
-                    <span className="self-start rounded-full bg-accent/10 px-3 py-1 text-sm text-accent">
+                {/*Badge*/}
+                <div
+                    className="flex min-w-0 flex-1 flex-col items-start gap-5">
+                    <motion.span {...fadeUp(0)}
+                        className="self-start rounded-full bg-accent/10 px-3 py-1 text-sm text-accent">
                         Crescer com o que tenho. Construir com o que aprendo.
-                    </span>
+                    </motion.span>
 
-                    <h1 className="text-3xl font-bold leading-tight sm:text-4xl md:text-5xl">
+                    <motion.h1 {...fadeUp(0.15)}
+                        className="text-3xl font-bold leading-tight sm:text-4xl md:text-5xl">
                         Fernando B Sebastião
-                    </h1>
+                    </motion.h1>
 
-                    <p className="leading-relaxed text-text-secondary">
+                    <motion.p {...fadeUp(0.3)}
+                        className="leading-relaxed text-text-secondary">
                         Desenvolvedor web focado em criar interfaces intuitivas
                         e transformar ideias em aplicações funcionais. Trabalho
                         com React, TypeScript, Next.js e Tailwind CSS, com atenção
                         à experiência do utilizador (UI/UX) e uma evolução
                         contínua em engenharia de software.
-                    </p>
+                    </motion.p>
+
                     {/* Redes sociais */}
-                    <div className="flex items-center gap-5">
+                    <motion.div {...fadeUp(0.45)}
+                        className="flex items-center gap-5">
                         {workLinks.map(({ label, href, Icon, color }) => (
                             <a
                                 key={href}
@@ -65,9 +89,10 @@ export function Hero() {
                                 <Icon />
                             </a>
                         ))}
-                    </div>
+                    </motion.div>
                     {/* Botões */}
-                    <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row sm:flex-wrap">
+                    <motion.div  {...fadeUp(0.6)}
+                        className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row sm:flex-wrap">
                         <a href="/Fernando-CV.pdf"
                             target="_blank"
                             rel="noopener noreferrer"
@@ -81,13 +106,14 @@ export function Hero() {
                         >
                             Ver projetos
                         </a>
-                    </div>
+                    </motion.div>
 
 
                 </div>
 
                 {/* Fotografia */}
-                <div className="flex w-full justify-center md:flex-1">
+                <motion.div {...fadeScale(0.3)}
+                    className="flex w-full justify-center md:flex-1">
                     <Image
                         className="h-82 w-56 rounded-2xl object-cover sm:h-80 sm:w-64 md:h-110 md:w-80"
                         src="/Perfil-Dev.png"
@@ -96,7 +122,7 @@ export function Hero() {
                         height={400}
                         priority
                     />
-                </div>
+                </motion.div>
             </div>
         </section>
     );
