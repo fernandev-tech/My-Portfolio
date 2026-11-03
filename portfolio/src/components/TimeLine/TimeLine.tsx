@@ -1,3 +1,4 @@
+import { Reveal } from "@/components/ui/Reveal";
 
 type MyJourney = {
     year: string,
@@ -31,18 +32,30 @@ export function TimeLine() {
     return (
         <section id="timeline"
             className="max-w-6xl mx-auto px-4 py-12 space-y-10 sm:px-6 sm:py-16 md:py-20">
-            <h2 className="text-3xl font-bold mb-8 sm:text-4xl">Minha Jornada</h2>
+            <Reveal>
+                <h2 className="text-3xl font-bold mb-8 sm:text-4xl">Minha Jornada</h2>
+            </Reveal>
             {myJourney.map((journey, index) => (
-                <div
-                    key={journey.year}
-                    className="relative pl-8 border-l-2 border-border ">
-                    <div
-                        className={`absolute left-[-9px] top-1 rounded-full bg-accent ${index === myJourney.length - 1 ? "w-5 h-5 ring-4 ring-accent/30" : "w-4 h-4"
-                            }`}/>
-                    <span className="text-accent font-mono text-sm">{journey.year}</span>
-                    <h3 className="text-xl font-bold mt-1">{journey.title}</h3>
-                    <p className="text-text-secondary mt-2">{journey.description}</p>
-                </div>
+                <Reveal key={journey.year}>
+                    <div className="relative pl-8 border-l-2 border-border">
+                        <div
+                            className={`absolute left-[-9px] top-1 rounded-full bg-accent ${index === myJourney.length - 1
+                                    ? "w-5 h-5 ring-4 ring-accent/30"
+                                    : "w-4 h-4"
+                                }`}/>
+                        <span className="text-accent font-mono text-sm">
+                            {journey.year}
+                        </span>
+
+                        <h3 className="text-xl font-bold mt-1">
+                            {journey.title}
+                        </h3>
+
+                        <p className="text-text-secondary mt-2">
+                            {journey.description}
+                        </p>
+                    </div>
+                </Reveal>
             ))}
         </section>
     )

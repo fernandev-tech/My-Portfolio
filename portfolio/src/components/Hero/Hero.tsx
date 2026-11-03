@@ -93,7 +93,7 @@ export function Hero() {
                     {/* Botões */}
                     <motion.div  {...fadeUp(0.6)}
                         className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row sm:flex-wrap">
-                        <a href="/Fernando-CV.pdf"
+                        <a href="/Fernandev_Resume-1.pdf"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="w-full rounded-lg bg-accent px-6 py-3 text-center font-medium text-primary transition-opacity hover:opacity-90 sm:w-auto">
