@@ -88,7 +88,7 @@ export function Footer() {
 
       {/* Copyright e navegação */}
       <div className="flex flex-col items-center gap-4 text-center md:items-end md:text-right">
-        <p className="flex items-center justify-center gap-2 text-sm text-muted-foreground md:justify-end">
+        <p className="flex items-star md:items-center justify-center gap-2 text-sm text-muted-foreground md:justify-end">
           <FaRegCopyright aria-hidden="true" className="shrink-0" />
           <span>
             {currentYear} Fernando B. Sebastião. Todos os direitos reservados.

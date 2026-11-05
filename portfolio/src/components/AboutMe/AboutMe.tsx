@@ -1,9 +1,10 @@
+
 "use client";
 
 import { useState } from "react";
 import { motion } from "motion/react";
 import { revealUp } from "@/lib/animations";
-
+import { Reveal } from "@/components/ui/Reveal";
 
 type AboutTabs = {
   id: string;
@@ -48,73 +49,89 @@ export function AboutMe() {
       id="sobre"
       className="mx-auto max-w-6xl space-y-4 px-4 py-12 sm:px-6 sm:py-16 md:py-20"
     >
-      <motion.h2 {...revealUp()}
-        className="mb-6 text-3xl font-bold sm:mb-8 sm:text-4xl">
+      <motion.h2
+        {...revealUp()}
+        className="mb-6 text-3xl font-bold sm:mb-8 sm:text-4xl"
+      >
         Sobre Mim
       </motion.h2>
 
-      <motion.div {...revealUp(0.2)}
-        className="space-y-4 leading-relaxed text-text-secondary">
-        <p>
-          Sou Fernando B Sebastião, desenvolvedor web atualmente
-          com foco em Frontend. Trabalho principalmente com
-          JavaScript, TypeScript, React, Next.js e Tailwind CSS,
-          criando interfaces funcionais, responsivas e bem estruturadas.
-        </p>
+      <div className="space-y-4 leading-relaxed text-text-secondary">
+        <Reveal>
+          <p>
+            Sou Fernando B Sebastião, desenvolvedor web atualmente
+            com foco em Frontend. Trabalho principalmente com
+            JavaScript, TypeScript, React, Next.js e Tailwind CSS,
+            criando interfaces funcionais, responsivas e bem estruturadas.
+          </p>
+        </Reveal>
 
-        <p>
-          No desenvolvimento, procuro ir além de fazer uma interface
-          funcionar. Preocupo-me com a lógica da aplicação, a
-          organização do código e a experiência de quem utiliza
-          aquilo que construo.
-        </p>
+        <Reveal>
+          <p>
+            No desenvolvimento, procuro ir além de fazer uma interface
+            funcionar. Preocupo-me com a lógica da aplicação, a
+            organização do código e a experiência de quem utiliza
+            aquilo que construo.
+          </p>
+        </Reveal>
 
-        <p>
-          A minha jornada na programação começou do zero e, durante
-          uma parte dos meus estudos, sem ter um computador próprio.
-          Foi pelo telemóvel que comecei a praticar HTML, CSS e
-          JavaScript e a transformar os primeiros conceitos em
-          pequenos projetos.
-        </p>
+        <Reveal>
+          <p>
+            A minha jornada na programação começou do zero e, durante
+            uma parte dos meus estudos, sem ter um computador próprio.
+            Foi pelo telemóvel que comecei a praticar HTML, CSS e
+            JavaScript e a transformar os primeiros conceitos em
+            pequenos projetos.
+          </p>
+        </Reveal>
 
-        <p>
-          Esse percurso ensinou-me a aprender com os recursos que
-          tenho, procurar soluções por conta própria, desenvolver
-          autonomia e continuar a evoluir mesmo quando as condições
-          não são ideais.
-        </p>
+        <Reveal>
+          <p>
+            Esse percurso ensinou-me a aprender com os recursos que
+            tenho, procurar soluções por conta própria, desenvolver
+            autonomia e continuar a evoluir mesmo quando as condições
+            não são ideais.
+          </p>
+        </Reveal>
 
-        <p>
-          Atualmente, continuo a aprofundar os meus conhecimentos
-          em desenvolvimento web e a expandir a minha base para
-          Backend, APIs e bases de dados, com o objetivo de
-          compreender e construir aplicações cada vez mais completas.
-        </p>
+        <Reveal>
+          <p>
+            Atualmente, continuo a aprofundar os meus conhecimentos
+            em desenvolvimento web e a expandir a minha base para
+            Backend, APIs e bases de dados, com o objetivo de
+            compreender e construir aplicações cada vez mais completas.
+          </p>
+        </Reveal>
 
-        <p className="mt-6 border-l-4 border-accent pl-4">
-          <span className="font-semibold text-accent">
-            Beyond Code:{" "}
-          </span>
-          Além de desenvolver, também ensino programação para
-          iniciantes. Essa experiência ajuda-me a comunicar ideias
-          técnicas de forma simples, trabalhar com diferentes
-          pessoas e continuar a aprender enquanto ensino.
-        </p>
-      </motion.div>
+        <Reveal>
+          <p className="mt-6 border-l-4 border-accent pl-4">
+            <span className="font-semibold text-accent">
+              Beyond Code:{" "}
+            </span>
+            Além de desenvolver, também ensino programação para
+            iniciantes. Essa experiência ajuda-me a comunicar ideias
+            técnicas de forma simples, trabalhar com diferentes
+            pessoas e continuar a aprender enquanto ensino.
+          </p>
+        </Reveal>
+      </div>
 
       {/* Botões das informações adicionais */}
-      <motion.div {...revealUp(0.4)}
-      className="mt-8 flex flex-wrap gap-3">
+      <motion.div
+        {...revealUp(0.4)}
+        className="mt-8 flex flex-wrap gap-3"
+      >
         {aboutTabs.map((aboutTab) => (
           <button
             key={aboutTab.id}
             type="button"
             aria-expanded={aboutTab.id === activeTab}
             aria-controls="about-tab-panel"
-            className={`max-w-full rounded-lg px-3 py-2 text-sm font-medium transition-colors sm:px-4 sm:text-base ${aboutTab.id === activeTab
-              ? "bg-accent text-primary"
-              : "bg-surface text-text-secondary"
-              }`}
+            className={`max-w-full rounded-lg px-3 py-2 text-sm font-medium transition-colors sm:px-4 sm:text-base ${
+              aboutTab.id === activeTab
+                ? "bg-accent text-primary"
+                : "bg-surface text-text-secondary"
+            }`}
             onClick={() => {
               setActiveTab(
                 aboutTab.id === activeTab ? null : aboutTab.id
@@ -130,10 +147,11 @@ export function AboutMe() {
       <div
         id="about-tab-panel"
         aria-live="polite"
-        className={`overflow-hidden transition-all duration-300 ${contentTab
-          ? "mt-6 max-h-160 rounded-xl bg-surface p-4 opacity-100 sm:p-6"
-          : "max-h-0 p-0 opacity-0"
-          }`}
+        className={`overflow-hidden transition-all duration-300 ${
+          contentTab
+            ? "mt-6 max-h-160 rounded-xl bg-surface p-4 opacity-100 sm:p-6"
+            : "max-h-0 p-0 opacity-0"
+        }`}
       >
         {contentTab?.format === "list" ? (
           <ul className="space-y-2">

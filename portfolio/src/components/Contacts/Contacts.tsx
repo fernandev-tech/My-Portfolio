@@ -4,19 +4,25 @@ import { FaWhatsapp } from "react-icons/fa";
 import { ContactCard } from "./ContactCard";
 import { SiGmail } from "react-icons/si";
 import { ContactForm } from "./ContactForm";
+import { Reveal } from "@/components/ui/Reveal";
+
 export function Contacts() {
     return (
         <section id="contatos"
             className="max-w-6xl mx-auto px-6 py-20">
-            <h2 className="text-4xl font-bold mb-8">Contatos</h2>
-
+            <Reveal>
+                <h2 className="text-4xl font-bold mb-8">Contatos</h2>
+            </Reveal>
             <div className="">
-                <div className="mb-8 flex flex-col max-w-2xl ">
-                    <h2 className="text-2xl font-semibold tracking-tight mb-3">
-                        Vamos conversar.
-                    </h2>
-                    <p className="text-base leading-7 text-gray-400">Estou disponível para conversar sobre oportunidades profissionais, desenvolvimento de sites e aplicações Web, planeamento de projetos e colaborações em tecnologia.</p>
-                </div>
+                <Reveal>
+                    <div className="mb-8 flex flex-col max-w-2xl ">
+                        <h2 className="text-2xl font-semibold tracking-tight mb-3">
+                            Vamos conversar.
+                        </h2>
+                        <p className="text-base leading-7 text-gray-400">Estou disponível para conversar sobre oportunidades profissionais, desenvolvimento de sites e aplicações Web, planeamento de projetos e colaborações em tecnologia.</p>
+                    </div>
+                </Reveal>
+
                 <div className="grid grid-cols-1 md:grid-cols-2 items-start gap-8">
 
                     <div className="mt-4 flex flex-col gap-8">

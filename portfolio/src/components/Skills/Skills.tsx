@@ -1,3 +1,4 @@
+
 import {
     SiHtml5,
     SiJavascript,
@@ -12,8 +13,11 @@ import {
     SiVercel,
     SiNetlify,
 } from "react-icons/si";
+
 import { BiLogoVisualStudio } from "react-icons/bi";
 import { FaCss3Alt } from "react-icons/fa";
+import { Reveal } from "@/components/ui/Reveal";
+
 type Skill = {
     name: string,
     year: string,
@@ -26,6 +30,7 @@ type SkillCategory = {
     category: string,
     skills: Skill[],
 }
+
 const skillCategories: SkillCategory[] = [
     {
         category: "Frontend",
@@ -38,7 +43,6 @@ const skillCategories: SkillCategory[] = [
             { name: "TypeScript", year: "2026", icon: <SiTypescript />, color: "#3178C6" },
             { name: "Tailwind CSS", year: "2026", icon: <SiTailwindcss />, color: "#06B6D4" },
         ],
-
     },
     {
         category: "Backend",
@@ -46,14 +50,12 @@ const skillCategories: SkillCategory[] = [
             { name: "NodeJS", year: "2026", icon: <SiNodedotjs />, color: "#5FA04E" },
         ],
     },
-
     {
         category: "DataBase",
         skills: [
             { name: "MySql", year: "2026", icon: <SiMysql />, color: "#4479A1" },
         ],
     },
-
     {
         category: "Tools",
         skills: [
@@ -64,44 +66,59 @@ const skillCategories: SkillCategory[] = [
             { name: "Vercel", year: "2025", icon: <SiVercel />, color: "#FFFFFF", badgeBg: "#000000" },
         ],
     },
-]
+];
+
 export function Skills() {
     return (
-        <section id="habilidades"
-            className="max-w-6xl mx-auto px-6 py-20">
-            <h2 className="text-4xl font-bold mb-8">Habilidades</h2>
+        <section
+            id="habilidades"
+            className="max-w-6xl mx-auto px-6 py-20"
+        >
+            <Reveal>
+                <h2 className="text-4xl font-bold mb-8">
+                    Habilidades
+                </h2>
+            </Reveal>
 
             {skillCategories.map(category => (
-                <div key={category.category}
-                    className="mb-10">
-                    <h3 className="text-xl font-semibold text-accent mb-4">{category.category}</h3>
-                    <div
-                        className=" grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-8">
+                <div
+                    key={category.category}
+                    className="mb-10"
+                >
+                    <Reveal>
+                        <h3 className="text-xl font-semibold text-accent mb-4">
+                            {category.category}
+                        </h3>
+                    </Reveal>
+
+                    <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-8">
                         {category.skills.map(skill => (
-                            <div
-                                key={skill.name}
-                                className="relative bg-surface rounded-xl p-4 text-center hover:-translate-y-1 transition-transform duration-300">
+                            <Reveal key={skill.name}>
+                                <div className="relative bg-surface rounded-xl p-4 text-center hover:-translate-y-1 transition-transform duration-300">
 
-                                <span
-                                    className="absolute top-2 right-2 text-xs bg-accent/10 text-accent rounded-full px-2 py-0.5">{skill.year}</span>
-                                <div
-                                    style={{
-                                        color: skill.color,
-                                        backgroundColor: skill.badgeBg,
+                                    <span className="absolute top-2 right-2 text-xs bg-accent/10 text-accent rounded-full px-2 py-0.5">
+                                        {skill.year}
+                                    </span>
 
-                                    }}
-                                    className={`text-6xl mx-auto w-20 h-20 flex items-center justify-center ${skill.badgeBg ? "rounded-full" : ""
-                                        }`}>
-                                    {skill.icon}
+                                    <div
+                                        style={{
+                                            color: skill.color,
+                                            backgroundColor: skill.badgeBg,
+                                        }}
+                                        className={`text-6xl mx-auto w-20 h-20 flex items-center justify-center ${skill.badgeBg ? "rounded-full" : ""}`}
+                                    >
+                                        {skill.icon}
+                                    </div>
+
+                                    <p className="font-medium mt-2">
+                                        {skill.name}
+                                    </p>
                                 </div>
-                                <p className="font-medium mt-2">{skill.name}</p>
-                            </div>
+                            </Reveal>
                         ))}
                     </div>
                 </div>
             ))}
-
         </section>
-
-    )
+    );
 }
