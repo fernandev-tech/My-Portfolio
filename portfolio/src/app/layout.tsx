@@ -15,8 +15,8 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Fernando B Sebastião — Desenvolvedor Frontend",
-  description: "Portfólio de Fernando B Sebastião, desenvolvedor frontend.",
+  title: "Fernando B Sebastião — Desenvolvedor de Software",
+  description: "Portfólio de Fernando B Sebastião, desenvolvedor de software.",
 };
 
 export default function RootLayout({

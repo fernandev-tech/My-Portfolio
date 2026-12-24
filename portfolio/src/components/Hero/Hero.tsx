@@ -21,7 +21,7 @@ const workLinks: WorkLink[] = [
     },
     {
         label: "LinkedIn",
-        href: "https://linkedin.com/fernandobsebastiao",
+        href: "https://www.linkedin.com/in/fernando-b-sebastiao",
         Icon: FaLinkedin,
         color: "#0A66C2",
     },

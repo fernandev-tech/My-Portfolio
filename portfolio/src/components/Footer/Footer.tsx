@@ -31,7 +31,7 @@ const socialLinks: SocialLink[] = [
     color: "#25D366",
   },
   {
-    href: "https://linkedin.com/fernandobsebastiao",
+    href: "https://www.linkedin.com/in/fernando-b-sebastiao",
     label: "LinkedIn",
     Icon: FaLinkedin,
     color: "#0A66C2",

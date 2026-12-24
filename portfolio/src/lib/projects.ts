@@ -24,7 +24,7 @@ export const projects: Project[] = [
         typeProject: "Web",
         year: "2026",
         tags: ["React", "JavaScript", "Vite", "CSS Modules", "LocalStorage"],
-        image: "/Projects/Task-Flow/Task-flow-screen.png",
+        image: "/Projects/Task-Flow/new-interface-of-task-flow.png",
         viewProject: "https://task-flow-fernandev.vercel.app/",
         viewCode: "https://github.com/fernandev-tech/Task-Flow/",
         description: [
