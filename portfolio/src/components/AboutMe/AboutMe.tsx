@@ -19,7 +19,7 @@ const aboutTabs: AboutTabs[] = [
     label: "Formação Académica",
     content: [
       "Iniciei os meus estudos no Ensino Médio em 2023 - 2024, no Instituto Politécnico Privado O Pensador do Futuro II. Atualmente, frequento o último ano, na 13.ª classe, do curso de Informática Geral.",
-      "Durante esse período, aprofundei conhecimentos em diversas áreas da informática e comecei a explorar programação por conta própria.",
+      "Durante esse período, aprofundei conhecimentos em algumas áreas da informática e comecei a explorar programação por conta própria.",
     ],
     format: "paragraph",
   },
@@ -32,7 +32,7 @@ const aboutTabs: AboutTabs[] = [
   {
     id: "idiomas",
     label: "Idiomas Falados",
-    content: ["Português", "Inglês"],
+    content: ["Português fluente", "Inglês básico"],
     format: "list",
   },
 ];
@@ -59,10 +59,9 @@ export function AboutMe() {
       <div className="space-y-4 leading-relaxed text-text-secondary">
         <Reveal>
           <p>
-            Sou Fernando B Sebastião, desenvolvedor web atualmente
-            com foco em Frontend. Trabalho principalmente com
-            JavaScript, TypeScript, React, Next.js e Tailwind CSS,
-            criando interfaces funcionais, responsivas e bem estruturadas.
+            Sou Fernando B Sebastião, desenvolvedor de software, atualmente
+            com foco em desenvolvimento web. Trabalho principalmente com
+            JavaScript, TypeScript, React, Next.js e Tailwind CSS, enquanto aprofundo os meus conhecimentos em Backend, APIs e bases de dados, procurando construir aplicações funcionais, bem estruturadas e com uma boa experiência de utilização.
           </p>
         </Reveal>
 
@@ -79,7 +78,7 @@ export function AboutMe() {
           <p>
             A minha jornada na programação começou do zero e, durante
             uma parte dos meus estudos, sem ter um computador próprio.
-            Foi pelo telemóvel que comecei a praticar HTML, CSS e
+            Foi pelo telemóvel que comecei que comecei a praticar lógica de programação e algoritmo no Portugol Studios, linguagem C e C#. Depois me interessei em desenvolvimento web e comecei a praticar HTML, CSS e
             JavaScript e a transformar os primeiros conceitos em
             pequenos projetos.
           </p>
@@ -99,19 +98,16 @@ export function AboutMe() {
             Atualmente, continuo a aprofundar os meus conhecimentos
             em desenvolvimento web e a expandir a minha base para
             Backend, APIs e bases de dados, com o objetivo de
-            compreender e construir aplicações cada vez mais completas.
+            compreender, construir aplicações cada vez mais completas e expandir os meus conhecimentos em desenvolvimento mobile.
           </p>
         </Reveal>
 
         <Reveal>
           <p className="mt-6 border-l-4 border-accent pl-4">
-            <span className="font-semibold text-accent">
+            <span className="font-semibold text-accent"> 
               Beyond Code:{" "}
             </span>
-            Além de desenvolver, também ensino programação para
-            iniciantes. Essa experiência ajuda-me a comunicar ideias
-            técnicas de forma simples, trabalhar com diferentes
-            pessoas e continuar a aprender enquanto ensino.
+           Para além do desenvolvimento de software, tenho conhecimentos em ferramentas de produtividade, como Word, PowerPoint e folhas de cálculo, bem como conhecimentos gerais de informática e utilização de sistemas operativos, incluindo Linux. Também partilho conhecimentos através do ensino de programação para iniciantes, uma experiência que me ajuda a comunicar ideias técnicas de forma simples, desenvolver a capacidade de colaboração e continuar a aprender enquanto ensino.
           </p>
         </Reveal>
       </div>

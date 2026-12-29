@@ -90,7 +90,7 @@ export function ContactForm() {
                         ))}
                         <button
                             className={buttonClassName}
-                            type="submit">Enviar mensagem</button>
+                            type="submit">Enviar mensagem <LuSend /></button>
                     </div>
                 </form>
             </div>
