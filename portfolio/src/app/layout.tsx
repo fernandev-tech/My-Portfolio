@@ -14,9 +14,40 @@ const jetbrainsMono = JetBrains_Mono({
   variable: "--font-jetbrains",
 });
 
+
 export const metadata: Metadata = {
-  title: "Fernando B Sebastião — Desenvolvedor de Software",
-  description: "Portfólio de Fernando B Sebastião, desenvolvedor de software.",
+  metadataBase: new URL("https://fernandev.vercel.app/"),
+
+  title: "Fernandev | Fernando B Sebastião",
+  description:
+    "Portfólio de Fernando B Sebastião (Fernandev), desenvolvedor de software. Conheça os meus projetos, competências e percurso no desenvolvimento web.",
+
+  applicationName: "Fernandev",
+
+  authors: [
+    {
+      name: "Fernando B Sebastião",
+    },
+  ],
+
+  creator: "Fernando B Sebastião",
+  publisher: "Fernandev",
+
+  openGraph: {
+    title: "Fernandev | Fernando B Sebastião  ",
+    description:
+      "Conheça o percurso, as competências e os projetos de Fernando B Sebastião, desenvolvedor de software.",
+    siteName: "Fernandev",
+    locale: "pt_AO",
+    type: "website",
+  },
+
+  twitter: {
+    card: "summary",
+    title: "Fernandev | Fernando B Sebastião  ",
+    description:
+      "Portfólio de Fernando B Sebastião — desenvolvedor de software.",
+  },
 };
 
 export default function RootLayout({
@@ -32,7 +63,7 @@ export default function RootLayout({
         <WhatsAppBubble />
         <Footer />
 
-        
+
       </body>
     </html>
   );
