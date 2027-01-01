@@ -8,23 +8,23 @@ type MyJourney = {
 const myJourney: MyJourney[] = [
     {
         year: "2023",
-        title: "Início dos Estudos em Informática",
-        description: "Início da formação técnica em informática no ensino médio, desenvolvendo interesse por tecnologia mesmo sem possuir computador ou telemóvel próprio.",
+        title: "Início da Formação em Informática no Médio",
+        description: "iniciei o ensino médio técnico em Informática, despertando o meu interesse pela tecnologia e uma forte paixão por programação quando estudávamos lógica de programação usando a ferramenta Portugol Studios. E nesse ano ainda não possuía um telemóvel nem um computador próprio.",
     },
     {
         year: "2024",
-        title: "Primeiros Passos na Programação",
-        description: "Aprendizagem de lógica de programação utilizando Portugol e desenvolvimento dos primeiros algoritmos. No final do ano, iniciei os estudos de HTML e desenvolvimento web.",
+        title: "Primeiros Passos na Programação e no Desenvolvimento Web",
+        description: "No segundo ano (11.ª classe), tive os primeiros contactos com a Linguagem C. Quando consegui o meu próprio telemóvel, passei a estudar essa linguagem de forma autónoma. No final do ano, interessei-me pelo desenvolvimento web e iniciei os meus estudos de HTML por conta própria.",
     },
     {
         year: "2025",
-        title: "Desenvolvimento Web e Linguagem C",
-        description: "Continuação dos estudos de HTML, aprendizagem de CSS e JavaScript e desenvolvimento de projetos web. Também desenvolvi exercícios e projetos em Linguagem C, utilizando principalmente os recursos disponíveis na escola.",
+        title: "Evolução no Desenvolvimento Web",
+        description: "Continuei os estudos de HTML e comecei a aprender CSS e, posteriormente, JavaScript, desenvolvendo pequenos projetos web. Enquanto ainda estudava Linguagem C na escola, realizei também alguns exercícios práticos nessa linguagem. No entanto, o meu interesse estava cada vez mais direcionado para o desenvolvimento web. Comecei também a explorar ferramentas como Git e GitHub, bem como serviços de hospedagem e deploy, como Netlify e Vercel, aprendendo a publicar e manter os meus projetos acessíveis na internet.",
     },
     {
         year: "2026",
-        title: "Projetos, Redes e Portfólio",
-        description: "Participação em projetos escolares com tecnologias como Next.js, aprofundamento em Redes de Computadores, revisão dos fundamentos de HTML, CSS e JavaScript moderno e desenvolvimento do meu portfólio profissional após adquirir meu primeiro computador pessoal. ",
+        title: "Projetos e Expansão dos Conhecimentos",
+        description: "Desenvolvi projetos pessoais e escolares, incluindo o pré-projeto de um Sistema de Gestão de Notas, na 12.ª classe. Após adquirir o meu primeiro computador, comecei a desenvolver o meu portfólio profissional e aprofundei os meus conhecimentos em desenvolvimento web, iniciando também os estudos de React, Next.js, TypeScript, Tailwind CSS, Node.js, Express e APIs. E como essas competências permitiu-me desenvolver alguns projetos. Explorei um pouco de Redes de Computadores utilizando o Cisco Packet Tracer e tive uma experiência de estágio remoto na área de programação . ",
     }
 ]
 export function TimeLine() {
